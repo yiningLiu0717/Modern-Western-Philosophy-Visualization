@@ -4,7 +4,9 @@
 
 ## GitHub Pages
 
-推送到 `main` 后，`.github/workflows/pages.yml` 会通过 GitHub Pages 部署静态站点。首次部署前，请在仓库 **Settings → Pages → Build and deployment** 中选择 **GitHub Actions**。
+本站从 `main` 分支的 `/(root)` 目录发布。仓库的 **Settings → Pages → Build and deployment** 中，Source 设为 **Deploy from a branch**，分支选择 `main`，目录选择 `/(root)`。推送到 `main` 后，GitHub Pages 会自动重新发布。
+
+网站地址：https://yiningliu0717.github.io/Modern-Western-Philosophy-Visualization/
 
 ## 内容说明
 
